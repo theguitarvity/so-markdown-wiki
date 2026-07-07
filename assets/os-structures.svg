@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+  <style>.box{fill:#f8fafc;stroke:#1f2937;stroke-width:2;rx:8}.kern{fill:#eef2ff;stroke:#4f46e5;stroke-width:2;rx:8}.srv{fill:#ecfdf5;stroke:#059669;stroke-width:2;rx:8}.txt{font-family:Arial,sans-serif;font-size:17px;fill:#111827;text-anchor:middle}.small{font-family:Arial,sans-serif;font-size:13px;fill:#374151;text-anchor:middle}.line{stroke:#475569;stroke-width:2;fill:none}</style>
+  <text class="txt" x="250" y="35">Monolitico / Modular</text>
+  <rect class="box" x="80" y="60" width="340" height="55"/><text class="txt" x="250" y="94">Aplicacoes</text>
+  <rect class="kern" x="80" y="140" width="340" height="90"/><text class="txt" x="250" y="176">Kernel + servicos + drivers</text><text class="small" x="250" y="202">chamadas internas rapidas</text>
+  <rect class="box" x="80" y="255" width="340" height="55"/><text class="txt" x="250" y="289">Hardware</text>
+  <path class="line" d="M250 115V140M250 230V255"/>
+  <text class="txt" x="750" y="35">Microkernel</text>
+  <rect class="box" x="580" y="60" width="340" height="55"/><text class="txt" x="750" y="94">Aplicacoes</text>
+  <rect class="srv" x="580" y="140" width="340" height="65"/><text class="txt" x="750" y="174">Servidores em usuario</text><text class="small" x="750" y="194">arquivos, rede, drivers</text>
+  <rect class="kern" x="580" y="230" width="340" height="55"/><text class="txt" x="750" y="264">Microkernel minimo</text>
+  <rect class="box" x="580" y="310" width="340" height="45"/><text class="txt" x="750" y="338">Hardware</text>
+  <path class="line" d="M750 115V140M750 205V230M750 285V310"/>
+</svg>
+

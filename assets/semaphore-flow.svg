@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360">
+  <style>.box{fill:#f8fafc;stroke:#1f2937;stroke-width:2;rx:10}.dec{fill:#fff7ed;stroke:#ea580c;stroke-width:2;rx:10}.ok{fill:#ecfdf5;stroke:#059669;stroke-width:2;rx:10}.txt{font-family:Arial,sans-serif;font-size:17px;fill:#111827;text-anchor:middle}.small{font-family:Arial,sans-serif;font-size:14px;fill:#374151;text-anchor:middle}.arr{stroke:#334155;stroke-width:2;marker-end:url(#arrow);fill:none}</style>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+  <rect class="box" x="55" y="135" width="145" height="60"/><text class="txt" x="128" y="171">wait(S)</text>
+  <rect class="dec" x="285" y="120" width="150" height="90"/><text class="txt" x="360" y="158">S &gt; 0?</text><text class="small" x="360" y="182">teste atomico</text>
+  <rect class="ok" x="525" y="70" width="170" height="60"/><text class="txt" x="610" y="106">entra</text>
+  <rect class="box" x="525" y="220" width="170" height="60"/><text class="txt" x="610" y="256">bloqueia</text>
+  <rect class="box" x="775" y="70" width="150" height="60"/><text class="txt" x="850" y="106">signal(S)</text>
+  <rect class="ok" x="775" y="220" width="150" height="60"/><text class="txt" x="850" y="247">acorda</text><text class="small" x="850" y="267">ou incrementa</text>
+  <path class="arr" d="M200 165H285"/>
+  <path class="arr" d="M435 145L525 110"/><text class="small" x="480" y="112">sim</text>
+  <path class="arr" d="M435 185L525 235"/><text class="small" x="480" y="232">nao</text>
+  <path class="arr" d="M695 100H775"/>
+  <path class="arr" d="M850 130V220"/>
+</svg>
+

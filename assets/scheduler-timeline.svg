@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="220" viewBox="0 0 980 220">
+  <style>.seg{stroke:#1f2937;stroke-width:2}.p1{fill:#dbeafe}.p2{fill:#dcfce7}.p3{fill:#fef3c7}.txt{font-family:Arial,sans-serif;font-size:18px;fill:#111827;text-anchor:middle}.small{font-family:Arial,sans-serif;font-size:13px;fill:#374151;text-anchor:middle}.axis{stroke:#334155;stroke-width:2}</style>
+  <text class="txt" x="490" y="32">Round-Robin com quantum 4</text>
+  <rect class="seg p1" x="70" y="80" width="160" height="65"/><text class="txt" x="150" y="119">P1</text>
+  <rect class="seg p2" x="230" y="80" width="160" height="65"/><text class="txt" x="310" y="119">P2</text>
+  <rect class="seg p3" x="390" y="80" width="160" height="65"/><text class="txt" x="470" y="119">P3</text>
+  <rect class="seg p1" x="550" y="80" width="160" height="65"/><text class="txt" x="630" y="119">P1</text>
+  <rect class="seg p2" x="710" y="80" width="80" height="65"/><text class="txt" x="750" y="119">P2</text>
+  <line class="axis" x1="70" y1="160" x2="790" y2="160"/>
+  <text class="small" x="70" y="182">0</text><text class="small" x="230" y="182">4</text><text class="small" x="390" y="182">8</text><text class="small" x="550" y="182">12</text><text class="small" x="710" y="182">16</text><text class="small" x="790" y="182">18</text>
+</svg>
+

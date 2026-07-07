@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="300" viewBox="0 0 980 300">
+  <style>.box{fill:#f8fafc;stroke:#1f2937;stroke-width:2;rx:10}.hot{fill:#fff7ed;stroke:#ea580c;stroke-width:2;rx:10}.ok{fill:#ecfdf5;stroke:#059669;stroke-width:2;rx:10}.txt{font-family:Arial,sans-serif;font-size:18px;fill:#111827;text-anchor:middle}.small{font-family:Arial,sans-serif;font-size:14px;fill:#374151;text-anchor:middle}.arr{stroke:#334155;stroke-width:2;marker-end:url(#arrow);fill:none}</style>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+  <rect class="box" x="40" y="110" width="160" height="70"/><text class="txt" x="120" y="140">Aplicacao</text><text class="small" x="120" y="163">modo usuario</text>
+  <rect class="hot" x="280" y="110" width="150" height="70"/><text class="txt" x="355" y="140">Trap</text><text class="small" x="355" y="163">syscall</text>
+  <rect class="box" x="520" y="110" width="170" height="70"/><text class="txt" x="605" y="140">Kernel</text><text class="small" x="605" y="163">valida e executa</text>
+  <rect class="ok" x="780" y="110" width="160" height="70"/><text class="txt" x="860" y="140">Hardware</text><text class="small" x="860" y="163">recurso protegido</text>
+  <path class="arr" d="M200 145H280"/><text class="small" x="240" y="130">pedido</text>
+  <path class="arr" d="M430 145H520"/><text class="small" x="475" y="130">modo kernel</text>
+  <path class="arr" d="M690 145H780"/>
+  <path class="arr" d="M780 178C650 260 300 260 200 178"/><text class="small" x="500" y="248">retorno ao usuario</text>
+</svg>
+
