@@ -148,3 +148,6 @@ Modulo carregavel nao e mais seguro so porque e modular. Ele roda em kernel.
 
 Camadas sao uma ideia de organizacao; sistemas reais podem misturar estrategias.
 
+## Proximo Artigo
+
+[Ir para P1 - processos, threads e troca de contexto](03-p1-processos-threads.md)

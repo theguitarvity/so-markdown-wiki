@@ -182,3 +182,7 @@ Compare alocacao contigua, encadeada e indexada.
 Por que sistema de arquivos precisa de metadados?
 
 > Porque dados brutos nao bastam; o SO precisa localizar blocos, validar permissoes, controlar tamanho, dono, datas e estado do arquivo.
+
+## Proximo Artigo
+
+[Ir para PO - sistemas de E/S](11-po-sistemas-es.md)

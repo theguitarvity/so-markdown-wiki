@@ -177,3 +177,6 @@ Como prevenir espera circular?
 
 > Impor ordem total aos recursos e exigir que todos os processos requisitem nessa ordem.
 
+## Proximo Artigo
+
+[Ir para Simulado - conteudo da P1](07-p1-simulado.md)

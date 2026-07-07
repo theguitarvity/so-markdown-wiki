@@ -156,3 +156,7 @@ Por que drivers ficam no kernel?
 Explique E/S assincrona.
 
 > A aplicacao inicia a operacao e continua executando. Quando a E/S termina, o SO notifica a aplicacao ou marca um evento/fila, evitando bloqueio do fluxo principal.
+
+## Proximo Artigo
+
+[Ir para Simulado - prova optativa](12-po-simulado.md)

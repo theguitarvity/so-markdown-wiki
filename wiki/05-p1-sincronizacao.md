@@ -162,3 +162,6 @@ Qual a diferenca entre mutex e semaforo contador?
 
 > Mutex protege uma secao critica com dono/uso exclusivo. Semaforo contador controla uma quantidade de permissoes ou recursos identicos.
 
+## Proximo Artigo
+
+[Ir para P1 - deadlocks](06-p1-deadlocks.md)

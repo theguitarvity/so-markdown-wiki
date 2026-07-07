@@ -166,3 +166,6 @@ Por que troca de contexto tem custo?
 
 > Porque o kernel salva e restaura estado sem executar trabalho util da aplicacao, alem de prejudicar cache e TLB.
 
+## Proximo Artigo
+
+[Ir para P1 - escalonamento de CPU](04-p1-escalonamento.md)

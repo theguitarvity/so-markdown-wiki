@@ -4,7 +4,7 @@
 
 A optativa deve misturar:
 
-- P1 inteira: modo dual, estruturas de SO, processos, PCB, escalonamento, sincronizacao e deadlocks. Para isso, use a trilha `wiki/10` ate `wiki/16`.
+- P1 inteira: modo dual, estruturas de SO, processos, PCB, escalonamento, sincronizacao e deadlocks. Para isso, use a trilha `wiki/01` ate `wiki/07`.
 - Pos-P1: gerencia de memoria, sistema de arquivos e sistemas de E/S.
 
 ## Previsoes fortes
@@ -61,3 +61,7 @@ Quando vier pergunta de memoria, sempre separe:
 - Race condition e dependencia indevida da ordem de execucao.
 - Deadlock precisa das quatro condicoes simultaneas.
 - Estado inseguro no banqueiro nao e deadlock certo; e ausencia de garantia.
+
+## Proximo Artigo
+
+[Ir para PO - gerencia de memoria](09-po-gerencia-memoria.md)

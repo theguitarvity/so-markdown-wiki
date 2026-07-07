@@ -136,3 +136,6 @@ Qual a diferenca entre trap e interrupcao?
 
 > Trap e causada intencionalmente pelo programa, como syscall. Interrupcao vem de evento externo, como timer ou termino de E/S.
 
+## Proximo Artigo
+
+[Ir para P1 - estruturas de sistemas operacionais](02-p1-estruturas-so.md)

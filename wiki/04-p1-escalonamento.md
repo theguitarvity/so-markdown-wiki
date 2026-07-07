@@ -181,3 +181,6 @@ Por que SJF reduz espera media?
 
 > Porque concluir tarefas curtas cedo diminui a quantidade de processos esperando atras de um processo longo.
 
+## Proximo Artigo
+
+[Ir para P1 - concorrencia e sincronizacao](05-p1-sincronizacao.md)

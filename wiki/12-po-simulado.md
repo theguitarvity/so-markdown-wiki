@@ -111,3 +111,7 @@ Quantum pequeno aumenta frequencia de trocas de contexto. Se o custo de salvar/r
 ### 13
 
 Nao. Estado inseguro significa que nao ha garantia de sequencia segura se todos pedirem seu maximo. O deadlock depende dos pedidos futuros; pode ocorrer ou nao.
+
+## Proximo Artigo
+
+[Voltar para o guia da jornada](../wiki-guide.md)

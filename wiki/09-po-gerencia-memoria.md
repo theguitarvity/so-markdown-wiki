@@ -191,3 +191,7 @@ Por que ainda existe fragmentacao interna?
 Por que TLB e importante?
 
 > Porque sem ela a traducao de endereco exigiria consultar a tabela de paginas com muita frequencia. A TLB guarda traducoes recentes e reduz acessos extras a memoria.
+
+## Proximo Artigo
+
+[Ir para PO - sistema de arquivos](10-po-sistema-arquivos.md)

@@ -146,3 +146,6 @@ Sequencia segura e ordem em que processos podem terminar usando recursos disponi
 
 Se todos pedem recursos em uma ordem global fixa, nao se forma ciclo de espera. Sem ciclo, a condicao de espera circular e quebrada.
 
+## Proximo Artigo
+
+[Ir para PO - plano de estudo](08-po-plano-estudo.md)
