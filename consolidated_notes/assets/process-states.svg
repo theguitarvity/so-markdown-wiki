@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+  <style>
+    .box{fill:#f8fafc;stroke:#1f2937;stroke-width:2;rx:10}
+    .term{fill:#ecfeff;stroke:#0891b2;stroke-width:2;rx:10}
+    .txt{font-family:Arial, sans-serif;font-size:20px;fill:#111827;text-anchor:middle}
+    .small{font-family:Arial, sans-serif;font-size:15px;fill:#374151;text-anchor:middle}
+    .arr{stroke:#334155;stroke-width:2;marker-end:url(#arrow);fill:none}
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+  <rect class="box" x="60" y="60" width="140" height="64"/>
+  <text class="txt" x="130" y="100">Novo</text>
+  <rect class="box" x="290" y="60" width="140" height="64"/>
+  <text class="txt" x="360" y="100">Pronto</text>
+  <rect class="term" x="520" y="60" width="160" height="64"/>
+  <text class="txt" x="600" y="100">Executando</text>
+  <rect class="box" x="520" y="230" width="160" height="64"/>
+  <text class="txt" x="600" y="270">Bloqueado</text>
+  <rect class="box" x="735" y="60" width="130" height="64"/>
+  <text class="txt" x="800" y="100">Terminado</text>
+  <path class="arr" d="M200 92H290"/>
+  <text class="small" x="245" y="78">admitido</text>
+  <path class="arr" d="M430 92H520"/>
+  <text class="small" x="475" y="78">despacho</text>
+  <path class="arr" d="M600 124V230"/>
+  <text class="small" x="690" y="184">E/S bloqueante</text>
+  <path class="arr" d="M520 262H360V124"/>
+  <text class="small" x="435" y="248">E/S concluida</text>
+  <path class="arr" d="M520 82C485 35 465 35 430 82"/>
+  <text class="small" x="475" y="35">quantum expira</text>
+  <path class="arr" d="M680 92H735"/>
+  <text class="small" x="708" y="78">exit</text>
+</svg>
+

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+  <style>
+    .dir{fill:#eff6ff;stroke:#2563eb;stroke-width:2;rx:8}
+    .file{fill:#f8fafc;stroke:#334155;stroke-width:2;rx:8}
+    .link{fill:#fefce8;stroke:#ca8a04;stroke-width:2;rx:8}
+    .txt{font-family:Arial, sans-serif;font-size:18px;fill:#111827;text-anchor:middle}
+    .small{font-family:Arial, sans-serif;font-size:14px;fill:#374151;text-anchor:middle}
+    .line{stroke:#475569;stroke-width:2;fill:none}
+    .dash{stroke:#ca8a04;stroke-width:2;stroke-dasharray:8 6;fill:none}
+  </style>
+  <rect class="dir" x="390" y="25" width="120" height="54"/><text class="txt" x="450" y="59">/</text>
+  <rect class="dir" x="390" y="115" width="120" height="54"/><text class="txt" x="450" y="149">home</text>
+  <rect class="dir" x="235" y="215" width="120" height="54"/><text class="txt" x="295" y="249">ana</text>
+  <rect class="dir" x="545" y="215" width="120" height="54"/><text class="txt" x="605" y="249">bob</text>
+  <rect class="file" x="160" y="305" width="180" height="42"/><text class="txt" x="250" y="332">relatorio.txt</text>
+  <rect class="link" x="540" y="305" width="185" height="42"/><text class="txt" x="632" y="332">link compartilhado</text>
+  <path class="line" d="M450 79V115"/>
+  <path class="line" d="M450 169V190H295V215"/>
+  <path class="line" d="M450 190H605V215"/>
+  <path class="line" d="M295 269V305"/>
+  <path class="line" d="M605 269V305"/>
+  <path class="dash" d="M540 326H340"/>
+  <text class="small" x="440" y="315">mesmo arquivo</text>
+</svg>
+

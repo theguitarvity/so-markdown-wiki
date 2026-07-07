@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="320" viewBox="0 0 980 320">
+  <style>
+    .box{fill:#f8fafc;stroke:#1f2937;stroke-width:2;rx:10}
+    .hot{fill:#fff7ed;stroke:#ea580c;stroke-width:2;rx:10}
+    .ok{fill:#ecfdf5;stroke:#059669;stroke-width:2;rx:10}
+    .txt{font-family:Arial, sans-serif;font-size:18px;fill:#111827;text-anchor:middle}
+    .small{font-family:Arial, sans-serif;font-size:14px;fill:#374151;text-anchor:middle}
+    .arr{stroke:#334155;stroke-width:2;marker-end:url(#arrow);fill:none}
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+  <rect class="box" x="40" y="115" width="150" height="70"/>
+  <text class="txt" x="115" y="145">CPU</text>
+  <text class="small" x="115" y="168">endereco logico</text>
+  <rect class="hot" x="260" y="115" width="150" height="70"/>
+  <text class="txt" x="335" y="145">MMU</text>
+  <text class="small" x="335" y="168">traduz/protege</text>
+  <rect class="box" x="490" y="45" width="150" height="70"/>
+  <text class="txt" x="565" y="75">TLB</text>
+  <text class="small" x="565" y="98">cache de mapas</text>
+  <rect class="box" x="490" y="200" width="190" height="70"/>
+  <text class="txt" x="585" y="230">Tabela paginas</text>
+  <text class="small" x="585" y="253">pagina -> quadro</text>
+  <rect class="ok" x="760" y="115" width="170" height="70"/>
+  <text class="txt" x="845" y="145">Memoria fisica</text>
+  <text class="small" x="845" y="168">quadro + offset</text>
+  <path class="arr" d="M190 150H260"/>
+  <path class="arr" d="M410 140L490 90"/>
+  <text class="small" x="455" y="98">consulta</text>
+  <path class="arr" d="M640 80C715 80 715 150 760 150"/>
+  <text class="small" x="710" y="74">hit</text>
+  <path class="arr" d="M565 115V200"/>
+  <text class="small" x="605" y="158">miss</text>
+  <path class="arr" d="M680 235C740 235 735 170 760 160"/>
+  <path class="arr" d="M585 200V125"/>
+</svg>
+

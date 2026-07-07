@@ -1,0 +1,14 @@
+.DS_Store
+
+# Source PDFs/images and full extracted raw material are kept local.
+books/
+classnotes/
+exercises/
+exam/
+prompts/
+consolidated_notes/raw/
+
+# Local scratch/editor files
+cursor.md
+*.tmp
+*.log

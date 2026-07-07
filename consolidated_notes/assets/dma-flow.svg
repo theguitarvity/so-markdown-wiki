@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+  <style>
+    .box{fill:#f8fafc;stroke:#1f2937;stroke-width:2;rx:10}
+    .hot{fill:#ecfdf5;stroke:#059669;stroke-width:2;rx:10}
+    .txt{font-family:Arial, sans-serif;font-size:18px;fill:#111827;text-anchor:middle}
+    .small{font-family:Arial, sans-serif;font-size:14px;fill:#374151;text-anchor:middle}
+    .arr{stroke:#334155;stroke-width:2;marker-end:url(#arrow);fill:none}
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+  <rect class="box" x="45" y="140" width="145" height="64"/><text class="txt" x="118" y="178">Processo</text>
+  <rect class="box" x="260" y="140" width="150" height="64"/><text class="txt" x="335" y="168">Kernel</text><text class="small" x="335" y="190">driver</text>
+  <rect class="hot" x="500" y="140" width="150" height="64"/><text class="txt" x="575" y="168">DMA</text><text class="small" x="575" y="190">controlador</text>
+  <rect class="box" x="765" y="55" width="160" height="64"/><text class="txt" x="845" y="92">Dispositivo</text>
+  <rect class="box" x="765" y="245" width="160" height="64"/><text class="txt" x="845" y="282">Memoria</text>
+  <path class="arr" d="M190 172H260"/><text class="small" x="225" y="158">read()</text>
+  <path class="arr" d="M410 172H500"/><text class="small" x="455" y="158">configura</text>
+  <path class="arr" d="M650 150C710 135 730 100 765 88"/><text class="small" x="705" y="118">solicita</text>
+  <path class="arr" d="M845 119C835 170 705 170 650 172"/><text class="small" x="755" y="162">dados</text>
+  <path class="arr" d="M650 195C705 220 725 265 765 277"/><text class="small" x="705" y="245">transfere</text>
+  <path class="arr" d="M575 140C560 70 380 70 335 140"/><text class="small" x="455" y="62">interrupcao ao fim</text>
+  <path class="arr" d="M335 204C310 285 150 270 118 204"/><text class="small" x="220" y="282">acorda processo</text>
+</svg>
