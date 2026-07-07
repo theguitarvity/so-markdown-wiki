@@ -1,6 +1,6 @@
 # Sistema de Arquivos
 
-Fontes principais: `raw/classnotes/09-sistema-arquivos.md` e livro Tanenbaum, capitulo 4.
+Fontes usadas na geracao: slide `09-sistema-arquivos` e livro Tanenbaum, capitulo 4.
 
 ## Ideia central
 

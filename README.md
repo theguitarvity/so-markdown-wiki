@@ -10,12 +10,14 @@ Objetivo: estudar para a prova optativa cobrindo a P1 e o conteudo posterior: ge
 4. Estude em ordem: `wiki/01-gerencia-memoria.md`, `wiki/02-sistema-arquivos.md`, `wiki/03-sistemas-es.md`.
 5. Feche com `wiki/04-simulado-po.md`, respondendo sem olhar e conferindo no gabarito.
 
-## Fontes ingeridas
+## Fontes usadas na geracao
 
-- `raw/classnotes/*.md`: slides extraidos dos PDFs da disciplina.
-- `raw/exercises/*.md`: listas extraidas dos PDFs de exercicios.
-- `raw/book/Sistemas Operacionais Modernos (Andrew S. Tanenbaum, Herbert Bos).md`: livro completo extraido para consulta.
-- `../exam/*.png`: prints da P1 transcritos visualmente em `p1.md`.
+Este repositorio contem apenas a wiki estudavel. As fontes brutas usadas para gerar o material ficaram fora do Git para manter o clone leve e evitar subir PDFs/livro/prints:
+
+- slides da disciplina;
+- listas de exercicios;
+- livro Sistemas Operacionais Modernos;
+- prints da P1, transcritos visualmente em `p1.md`.
 
 ## Diagramas
 

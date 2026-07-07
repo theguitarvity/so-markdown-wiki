@@ -107,13 +107,9 @@ Voce esta pronto se consegue responder sem olhar:
 - Bloqueante vs nao bloqueante vs assincrona?
 - Buffer vs cache vs spooling?
 
-## Fontes brutas para consulta
+## Fontes brutas
 
-Use apenas se quiser conferir detalhe no material original convertido:
-
-- Slides: [raw/classnotes](raw/classnotes)
-- Exercicios: [raw/exercises](raw/exercises)
-- Livro: [raw/book](raw/book)
+As fontes brutas usadas para gerar a wiki nao estao no repositorio remoto. Isso deixa o clone leve para o tablet e evita subir PDFs, livro extraido e prints. Para estudar, use os arquivos principais deste repo; eles ja consolidam o conteudo necessario.
 
 ## Ordem recomendada final
 

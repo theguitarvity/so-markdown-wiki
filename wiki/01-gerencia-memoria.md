@@ -1,6 +1,6 @@
 # Gerencia de Memoria
 
-Fontes principais: `raw/classnotes/08-gerenciamento-memoria.md` e livro Tanenbaum, capitulo 3.
+Fontes usadas na geracao: slide `08-gerenciamento-memoria` e livro Tanenbaum, capitulo 3.
 
 ## Ideia central
 

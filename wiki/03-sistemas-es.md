@@ -1,6 +1,6 @@
 # Sistemas de E/S
 
-Fontes principais: `raw/classnotes/10-sistemas-eS.md` e livro Tanenbaum, capitulo 5.
+Fontes usadas na geracao: slide `10-sistemas-eS` e livro Tanenbaum, capitulo 5.
 
 ## Ideia central
 
